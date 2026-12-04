@@ -1,0 +1,5 @@
+list different types of git commands and their purpose
+create a git local repo add and commit as a simple web application consisting of 5 pages
+create a remote repo in github.com. Push the above local repo to github.com. Explore the Push, Pull, Fetch options with remote repository.
+Clone a remote repo in local directory, Modify the implementation and push the updated changes back to remote repository 
+  
